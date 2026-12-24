@@ -99,3 +99,15 @@ nav li:first-child {
 }
 
 /* Navigation Bar end */
+
+
+/* page title */
+.page-title {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.title-elaboration {
+    text-align: center;
+    margin-top: 10px;
+}
