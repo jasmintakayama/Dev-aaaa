@@ -122,12 +122,90 @@ nav li:first-child {
 .gallery {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
+    column-gap: 16px;
+    grid-auto-rows: 2px;
+    align-items: start;
 }
 
 .gallery img {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: auto;
     object-fit: cover;
     display: block;
+}
+
+/* one picture per row on mobile */
+@media(max-width: 800px) {
+    .gallery {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+/* gallery filter and sort */
+.gallery-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 24px 16px;
+}
+
+.filter-button,
+#sort-select {
+    padding: 8px 16px;
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+    font: inherit;
+    cursor: pointer;
+}
+
+.filter-button:hover,
+.filter-button[aria-pressed="true"] {
+    background-color: #e8bbc7;
+}
+
+.gallery img[hidden] {
+    visibility: hidden;
+}
+
+.gallery-empty {
+    text-align: center;
+}
+
+/* gallery cards: click to switch between picture and text */
+.gallery-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    border: none;
+    background-color: white;
+    color: black;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.card-text {
+    position: absolute;
+    inset: 0;
+    padding: 20px;
+    overflow-y: auto;
+    line-height: 1.5;
+}
+
+.gallery-card[hidden],
+.card-text[hidden] {
+    display: none;
+}
+
+/* gallery adjustments on mobile */
+@media(max-width: 800px) {
+    .gallery-controls label {
+        width: 100%;
+        text-align: center;
+    }
 }

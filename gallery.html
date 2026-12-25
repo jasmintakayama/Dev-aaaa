@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Responsive Navbar</title>
+    <title>Gallery | Takayama</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -38,10 +38,106 @@
     <!--/Navigation Bar-->
 
     <h1 class="page-title">Gallery</h1>
-    <p class="title-elaboration">coming soon</p>
+
+    <!-- filter buttons and sort menu -->
+
+    <div class="gallery-controls">
+
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true">all</button>
+
+        <button type="button" class="filter-button" data-filter="architecture"
+            aria-pressed="false">architecture</button>
+
+        <button type="button" class="filter-button" data-filter="interior" aria-pressed="false">interior</button>
+
+        <button type="button" class="filter-button" data-filter="sculptures" aria-pressed="false">sculptures</button>
+
+        <button type="button" class="filter-button" data-filter="paintings" aria-pressed="false">paintings</button>
+
+        <label for="sort-select">sort by</label>
+
+        <select id="sort-select">
+            <option value="color">color</option>
+            <option value="newest">newest first</option>
+            <option value="oldest">oldest first</option>
+            <option value="title">title A–Z</option>
+
+
+        </select>
+
+    </div>
+
+    <!-- pictures: put one or more categories in data-category, with a space between them -->
+
+    <section class="gallery">
+
+        <button type="button" class="gallery-card" data-category="architecture sculptures" data-year="2023"
+            data-title="The Root" style="background-color: #2e2c20; color: white">
+            <img src="images/ETH_23FS_The_Root_1.jpg" alt="Playground The Root">
+            <span class="card-text" hidden>
+                <strong>The Root</strong><br>
+                The Root is a playground that was created for the forest next to ETH Hönggerberg. It was built around an
+                existing tree, resembling an abstract version of roots while educating children about trees and their
+                root systems. The Root was a project realized at the chair of Behaviorology from Professor Momoyo
+                Kaijima. It was a collaborative project by Zoe Hugi, Tabea Brochier, Kevin Keskin, Kenny Müller, Roxani
+                Heltriegel and Jasmin Takayama
+            </span>
+        </button>
+
+        <button type="button" class="gallery-card" data-category="architecture sculptures" data-year="2023"
+            data-title="The Root, model" style="background-color: #d6ccc0">
+            <img src="images/ETH_23FS_The_Root_Model_1.jpg" alt="Model of the playground The Root">
+            <span class="card-text" hidden>
+                <strong>The Root, model</strong><br>
+                PLACEHOLDER: write your text about the model here.
+            </span>
+        </button>
+
+        <button type="button" class="gallery-card" data-category="architecture" data-year="2022" data-title="City"
+            style="background-color: #8d8883">
+            <img src="images/ETH_22HS_City.jpg" alt="City model">
+            <span class="card-text" hidden>
+                <strong>City</strong><br>
+                PLACEHOLDER: write your text about City here.
+            </span>
+        </button>
+
+        <button type="button" class="gallery-card" data-category="architecture" data-year="2024"
+            data-title="Pink building" style="background-color: #938681">
+            <img src="images/placeholder.jpg" alt="Pink building model">
+            <span class="card-text" hidden>
+                <strong>Pink building</strong><br>
+                PLACEHOLDER: write your text about the pink building here.
+            </span>
+        </button>
+
+        <button type="button" class="gallery-card" data-category="architecture" data-year="2024"
+            data-title="Zurich City Model in District 4" style="background-color: #8b7f7a">
+            <img src="images/ETH_24FS_City_Model.jpg" alt="Zurich City Model District 4">
+            <span class="card-text" hidden>
+                <strong>Zurich City Model in District 4</strong><br>
+                PLACEHOLDER: write your text about the city model here.
+            </span>
+        </button>
+
+        <button type="button" class="gallery-card" data-category="sculptures" data-year="2018"
+            data-title="Sculpture of a head" style="background-color: #a99d97">
+            <img src="images/Sculpture_Clay_Head.jpg" alt="Sculpture of a head">
+            <span class="card-text" hidden>
+                <strong>Sculpture of a head</strong><br>
+                PLACEHOLDER: write your text about the sculpture here.
+            </span>
+        </button>
+
+    </section>
+
+
+    <p class="gallery-empty" hidden>No pictures here yet.</p>
+
 
     <!--Java Script-->
     <script src="script.js"></script>
+    <script src="gallery.js"></script>
     <!--Java Script-->
 
 </body>
